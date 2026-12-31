@@ -3,7 +3,7 @@
   "name": "Cosmic Tree",
   "author": "Pete Vagiakos",
   "github": "kombatant",
-  "version": "1.1",
+  "version": "1.2",
   "description": "A lone oak under a glowing amber Milky Way.",
   "brands": [
     "hyundai",
@@ -20,9 +20,15 @@
     "glow1": "#1AC8742A",
     "glow2": "#00000000",
     "shade": "#99000000",
-    "card": "#5C1C1712",
     "subtext": "#C9B8A6",
-    "accent": "#E8934A"
+    "accent": "#E8934A",
+    "popup": "#2E1F14",
+    "popup_text": "#FFEFE0",
+    "alert": "#1E1610",
+    "alert_button": "#E8934A",
+    "slider": "#E8934A",
+    "slider_track": "#5F4734",
+    "slider_knob": "#FFE6CC"
   },
   "wallpaper": "wallpaper.jpg",
   "boot_video": "boot.mp4",
